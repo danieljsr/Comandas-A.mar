@@ -309,14 +309,14 @@
         let comandas = [];
 
         // VERSIÓN DE DATOS: al cambiarla, todos los navegadores cargan las comandas publicadas
-        const DATA_VERSION = "2026-11-30-1";
+        const DATA_VERSION = "2026-11-30-2";
         const UPDATED_AT = "2026-11-26T16:50:00-04:00";
         const STAGES = ["Edición", "Revisión", "Correcciones", "Color", "Rev. final", "Entregado"];
 
         // COMANDAS PUBLICADAS (entrega en formato AAAA-MM-DD, vacío si no hay fecha)
         const defaultComandas = [
-            { id: "cmd-4", editor: "Javi", proyecto: "Sammie & Jordan", categoria: "Signature film", duracion: "12-15 min", entrega: "2026-12-04", etapa: 0, espera: "Esperando playlist, notas y clip", estado: "En edición. Pidió playlist, notas y el clip AMAR_CAM1_9506 el 26 nov (insistió el 30). Primer corte interno 4 dic · final 18 dic", despues: "" },
-            { id: "cmd-5", editor: "Daniel", proyecto: "Tania & Juan Antonio", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 2, espera: "", estado: "Corrigiendo color según feedback del 27 nov: ceremonia, getting ready y cóctel + volúmenes", despues: "" },
+            { id: "cmd-4", editor: "Javi", proyecto: "Sammie & Jordan", categoria: "Signature film", duracion: "12-15 min", entrega: "2026-12-04", etapa: 0, espera: "Esperando playlist, notas y clip", estado: "En edición. Pidió playlist, notas y el clip AMAR_CAM1_9506 el 26 nov. Primer corte interno 4 dic · final 18 dic", despues: "" },
+            { id: "cmd-5", editor: "Daniel", proyecto: "Tania & Juan Antonio", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 2, espera: "", estado: "Corrigiendo color", despues: "" },
             { id: "cmd-6", editor: "Machin", proyecto: "Elena & Guillermo", categoria: "Highlight", duracion: "2-3 min", entrega: "", etapa: 0, espera: "", estado: "En edición del highlight. Última pieza para cerrar Elena & Guillermo", despues: "" },
             { id: "cmd-9", editor: "Gilberto", proyecto: "Essie & Jeremy", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 1, espera: "Esperando comentarios de la 3C", estado: "Entregó la 3C el 26 nov. Machin manda comentarios para trabajarlos el lunes 30", despues: "" },
             { id: "cmd-2", editor: "Joel", proyecto: "Nora & Hamzah", categoria: "Editorial", duracion: "45-60 seg", entrega: "", etapa: 1, espera: "Esperando feedback de la v3", estado: "Entregó la v3 del Editorial I el 28 nov", despues: "Highlight Nora & Hamzah (3-5 min)" },
@@ -346,16 +346,14 @@
         // PIZARRA DE PENDIENTES: checklist que Daniel dicta. { texto, para (opcional), fecha (opcional), hecho: true para tacharlo }
         const PENDIENTES = [
             { texto: "Corregir color de Tania & Juan Antonio según feedback del 27 nov", para: "Daniel" },
-            { texto: "Playlist y notas de edición de Sammie & Jordan", para: "Javi · lo pidió el 26 nov, insistió el 30 · Ale" },
+            { texto: "Playlist y notas de edición de Sammie & Jordan", para: "Javi · lo pidió el 26 nov · Ale" },
             { texto: "Reenviarle el clip AMAR_CAM1_9506.MP4 de Sammie & Jordan (subió dañado)", para: "Javi · desde el 26 nov, ruta en su canal" },
             { texto: "Comentarios de la 3C de Essie & Jeremy", para: "Gilberto · entregó el 26 nov · Machin" },
             { texto: "Feedback de la v3 del Editorial de Nora & Hamzah", para: "Joel · entregó el 28 nov · jefes" },
             { texto: "Enviarle a Andre los speeches de Nava & Luke en alta para color", para: "Carlos · vencía el vie 27" },
             { texto: "Conformado de color de los speeches para reconectar", para: "Andre → Carlos · pedido el 29 nov" },
             { texto: "Confirmar si le funcionan los subs de Inesa & Gevork", para: "Andre · enviados el 25 nov" },
-            { texto: "Asignar nueva tarea a Kevin", para: "Kevin · libre desde el 27 nov" },
             { texto: "Confirmar recepción de la selección de Ana & Barbara", para: "Patricio · enviada el 26 nov" },
-            { texto: "Confirmar si ya se cerró el highlight de Elena & Guillermo", para: "Machin" },
             { texto: "Revisión del color de Tania & Juan Antonio", para: "Jefes · feedback el 27 nov", hecho: true }
         ];
 
