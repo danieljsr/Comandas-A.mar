@@ -309,20 +309,20 @@
         let comandas = [];
 
         // VERSIÓN DE DATOS: al cambiarla, todos los navegadores cargan las comandas publicadas
-        const DATA_VERSION = "2026-11-30-3";
-        const UPDATED_AT = "2026-11-30T22:35:00-04:00";
+        const DATA_VERSION = "2026-12-07-1";
+        const UPDATED_AT = "2026-12-07T10:25:00-04:00";
         const STAGES = ["Edición", "Revisión", "Correcciones", "Color", "Rev. final", "Entregado"];
 
         // COMANDAS PUBLICADAS (entrega en formato AAAA-MM-DD, vacío si no hay fecha)
         const defaultComandas = [
-            { id: "cmd-4", editor: "Javi", proyecto: "Sammie & Jordan", categoria: "Signature film", duracion: "12-15 min", entrega: "2026-12-04", etapa: 0, espera: "Esperando el clip AMAR_CAM1_9506 y respuesta a sus consultas", estado: "En edición. Recibió playlist y notas el 30 nov. Consultó duración (12-15 min) y música. Avisa que el primer corte puede pasar del 4 dic · final 18 dic", despues: "" },
-            { id: "cmd-5", editor: "Daniel", proyecto: "Tania & Juan Antonio", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 2, espera: "", estado: "Corrigiendo color", despues: "" },
-            { id: "cmd-6", editor: "Machin", proyecto: "Elena & Guillermo", categoria: "Highlight", duracion: "2-3 min", entrega: "", etapa: 0, espera: "", estado: "En edición del highlight. Última pieza para cerrar Elena & Guillermo", despues: "" },
-            { id: "cmd-9", editor: "Gilberto", proyecto: "Essie & Jeremy", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 2, espera: "", estado: "Recibió los últimos comentarios de la 3C el 30 nov (pequeños). Después pasa a color", despues: "" },
-            { id: "cmd-2", editor: "Joel", proyecto: "Nora & Hamzah", categoria: "Editorial", duracion: "45-60 seg", entrega: "", etapa: 2, espera: "", estado: "Trabajando los comentarios de la v3 del Editorial I (30 nov). Machin: «estamos súper cerca»", despues: "Highlight Nora & Hamzah (3-5 min)" },
-            { id: "cmd-1", editor: "Carlos", proyecto: "Madison & Leor", categoria: "Editorial", duracion: "15-30 seg", entrega: "", etapa: 0, espera: "", estado: "En edición. Recibió de Andre el proyecto de Nava & Luke (30 nov) para reconectar los speeches en alta", despues: "" },
-            { id: "cmd-3", editor: "Andre", proyecto: "Inesa & Gevork", categoria: "Master Documentary", duracion: "35-40 min", entrega: "", etapa: 0, espera: "Esperando respuesta sobre los valses", estado: "Montando el doc completo para un primer corte. Subs solo parciales (el programa no reconoce el idioma). Consultó cómo montar valses → fiesta", despues: "" },
-            { id: "cmd-7", editor: "Kevin", proyecto: "Fernanda & Timo", categoria: "Selección", duracion: "—", entrega: "", etapa: 5, espera: "", estado: "Selección entregada el 27 nov. Libre para nueva tarea", despues: "" },
+            { id: "cmd-4", editor: "Javi", proyecto: "Sammie & Jordan", categoria: "Signature film", duracion: "12-15 min", entrega: "2026-12-04", etapa: 0, espera: "", estado: "En edición. Recibió el clip AMAR_CAM1_9506 el 7 dic (falta que confirme que abre). Apunta a mandar el primer corte esta semana; viaja el 8 dic y sigue trabajando · final 18 dic", despues: "" },
+            { id: "cmd-5", editor: "Daniel", proyecto: "Tania & Juan Antonio", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 2, espera: "", estado: "Afinando los últimos planos del color para presentarlo", despues: "Editorial (30-45 seg) y ceremonia raw de Tania & Juan Antonio" },
+            { id: "cmd-6", editor: "Machin", proyecto: "Elena & Guillermo", categoria: "Highlight", duracion: "2-3 min", entrega: "", etapa: 0, espera: "", estado: "En edición del highlight. Avisó el 1 dic que va atrasado con la entrega. La corrección de la otra pieza ya fue aprobada", despues: "" },
+            { id: "cmd-9", editor: "Gilberto", proyecto: "Essie & Jeremy", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 2, espera: "", estado: "Haciendo los últimos ajustes de la 3C desde el 1 dic. Se le preguntó el 7 dic cuándo los vemos. Después pasa a color", despues: "" },
+            { id: "cmd-2", editor: "Joel", proyecto: "Nora & Hamzah", categoria: "Editorial", duracion: "45-60 seg", entrega: "2026-12-07", etapa: 2, espera: "", estado: "Rehaciendo el Editorial I con la canción («The Cloud») y el esqueleto de montaje que envió Ale el 3 dic. Machin pidió ver corte el lunes 7", despues: "Highlight Nora & Hamzah (3-5 min)" },
+            { id: "cmd-1", editor: "Carlos", proyecto: "Madison & Leor", categoria: "Editorial", duracion: "15-30 seg", entrega: "", etapa: 1, espera: "Esperando comentarios de Machin", estado: "Primer corte enviado el 4 dic. A Machin le gustó y el 7 dic avisó que deja algunos comentarios", despues: "" },
+            { id: "cmd-3", editor: "Andre", proyecto: "Inesa & Gevork", categoria: "Master Documentary", duracion: "35-40 min", entrega: "", etapa: 0, espera: "Esperando el archivo de la canción de los valses", estado: "Montando el primer corte. Offline del 3 al 7 dic. Ya tiene los clips de valses que faltaban y las correcciones de traducción de los novios en Frame.io", despues: "" },
+            { id: "cmd-7", editor: "Kevin", proyecto: "Marian & Ander", categoria: "Selección", duracion: "—", entrega: "", etapa: 0, espera: "", estado: "Recibió el material el 3 dic. Revisando unos clips que no reconectan (posible tema de proxies)", despues: "" },
             { id: "cmd-8", editor: "Patricio", proyecto: "Ana & Barbara", categoria: "Selección", duracion: "—", entrega: "", etapa: 0, espera: "", estado: "Confirmó la selección el 30 nov. En selección", despues: "" }
         ];
 
@@ -345,12 +345,18 @@
 
         // PIZARRA DE PENDIENTES: checklist que Daniel dicta. { texto, para (opcional), fecha (opcional), hecho: true para tacharlo }
         const PENDIENTES = [
+            { texto: "Conseguir el archivo de «Fly Me To The Moon» (Bobby Womack) que usaron en los valses de Inesa & Gevork", para: "Andre · pedido el 1 dic" },
+            { texto: "Comentarios del primer corte del Editorial de Madison & Leor", para: "Machin → Carlos · avisó el 7 dic" },
+            { texto: "Ver el nuevo corte del Editorial de Nora & Hamzah", para: "Joel · Machin lo pidió para el 7 dic" },
+            { texto: "Ver los ajustes de la 3C de Essie & Jeremy para pasar a color", para: "Gilberto · consultado el 7 dic" },
+            { texto: "Resolver los clips de Marian & Ander que no reconectan", para: "Daniel y Kevin · desde el 4 dic" },
+            { texto: "Confirmar si ya se entregó el Editorial de Adiela & Jon", para: "Ale · consultado el 7 dic" },
             { texto: "Corregir color de Tania & Juan Antonio según feedback del 27 nov", para: "Daniel" },
-            { texto: "Stringout de la selección de Nora & Hamzah", para: "Machin · pedido el 30 nov" },
-            { texto: "Responderle a Andre cómo montar los valses (aparte o dentro de la fiesta)", para: "Andre · preguntó el 30 nov" },
-            { texto: "Responderle a Javi: duración 12-15 min, música y fecha del primer corte", para: "Javi · preguntó el 30 nov" },
-            { texto: "Reenviarle el clip AMAR_CAM1_9506.MP4 de Sammie & Jordan (subió dañado)", para: "Javi · desde el 26 nov, ruta en su canal" },
-            { texto: "Reconectar en alta los speeches de Nava & Luke y enviárselos a Andre", para: "Carlos · recibió el proyecto el 30 nov" },
+            { texto: "Stringout de la selección de Nora & Hamzah", para: "Machin · enviado el 1 dic", hecho: true },
+            { texto: "Responderle a Andre cómo montar los valses (aparte o dentro de la fiesta)", para: "Daniel → Andre · Andre propone unir los 3 valses en uno" },
+            { texto: "Responderle a Javi: duración 12-15 min, música y fecha del primer corte", para: "Javi · respondido el 30 nov", hecho: true },
+            { texto: "Reenviarle el clip AMAR_CAM1_9506.MP4 de Sammie & Jordan (subió dañado)", para: "Javi · enviado el 7 dic", hecho: true },
+            { texto: "Reconectar en alta los speeches de Nava & Luke y enviárselos a Andre", para: "Carlos → Andre · entregados a los novios", hecho: true },
             { texto: "Playlist y notas de edición de Sammie & Jordan", para: "Javi · Ale las envió el 30 nov", hecho: true },
             { texto: "Comentarios de la 3C de Essie & Jeremy", para: "Gilberto · Machin el 30 nov", hecho: true },
             { texto: "Feedback de la v3 del Editorial de Nora & Hamzah", para: "Joel · Machin el 30 nov", hecho: true },
