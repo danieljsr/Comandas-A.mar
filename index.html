@@ -309,20 +309,20 @@
         let comandas = [];
 
         // VERSIÓN DE DATOS: al cambiarla, todos los navegadores cargan las comandas publicadas
-        const DATA_VERSION = "2026-12-09-4";
-        const UPDATED_AT = "2026-12-09T14:54:00-04:00";
+        const DATA_VERSION = "2026-12-09-5";
+        const UPDATED_AT = "2026-12-09T15:00:00-04:00";
         const STAGES = ["Edición", "Revisión", "Correcciones", "Color", "Rev. final", "Entregado"];
 
         // COMANDAS PUBLICADAS (entrega en formato AAAA-MM-DD, vacío si no hay fecha)
         const defaultComandas = [
-            { id: "cmd-4", editor: "Javi", proyecto: "Sammie & Jordan", categoria: "Signature film", duracion: "12-15 min", entrega: "2026-12-04", etapa: 0, espera: "", estado: "En edición. Confirmó el 8 dic que el clip AMAR_CAM1_9506 ya le abre. Viajó el 8 dic y sigue trabajando; apunta a mandar el primer corte esta semana · final 18 dic", despues: "" },
+            { id: "cmd-4", editor: "Javi", proyecto: "Sammie & Jordan", categoria: "Signature film", duracion: "12-15 min", entrega: "2026-12-04", etapa: 0, espera: "", estado: "En edición", despues: "" },
             { id: "cmd-5", editor: "Daniel", proyecto: "Tania & Juan Antonio", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 2, espera: "", estado: "Afinando los últimos planos del color para presentarlo", despues: "Ceremonia raw de Tania & Juan Antonio" },
-            { id: "cmd-6", editor: "Machin", proyecto: "Elena & Guillermo", categoria: "Highlight", duracion: "2-3 min", entrega: "", etapa: 0, espera: "", estado: "En edición del highlight. Avisó el 1 dic que va atrasado con la entrega. La corrección de la otra pieza ya fue aprobada", despues: "" },
-            { id: "cmd-9", editor: "Gilberto", proyecto: "Essie & Jeremy", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 3, espera: "", estado: "C4 enviada el 7 dic y aprobada por Ale el 8 dic. Pasa a color: ya sabe cómo armar el conformado (secuencia limpia en V1) para reconectar en alta y devolverle un ProRes 422HQ", despues: "" },
-            { id: "cmd-2", editor: "Joel", proyecto: "Nora & Hamzah", categoria: "Editorial", duracion: "45-60 seg", entrega: "2026-12-07", etapa: 3, espera: "", estado: "v4 el 7 dic y v5 el 8 dic. Ale aprobó el camino «Rosalía» con un ajuste (quitar un plano y extender otro). Envió la timeline para color el 9 dic", despues: "Highlight Nora & Hamzah (3-5 min)" },
-            { id: "cmd-1", editor: "Carlos", proyecto: "Madison & Leor", categoria: "Editorial", duracion: "45 seg", entrega: "", etapa: 3, espera: "Faltan audios de Madison", estado: "V2 de 45 seg el 7 dic, aprobada por Ale el 8 dic. Envió el conformado de color el 8 dic. Falta el mic de Madison: solo tiene el 2do mic", despues: "" },
+            { id: "cmd-6", editor: "Machin", proyecto: "Elena & Guillermo", categoria: "Highlight", duracion: "2-3 min", entrega: "", etapa: 0, espera: "", estado: "En edición", despues: "" },
+            { id: "cmd-9", editor: "Gilberto", proyecto: "Essie & Jeremy", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 3, espera: "Esperando conformado", estado: "Esperamos su conformado para color", despues: "" },
+            { id: "cmd-2", editor: "Joel", proyecto: "Nora & Hamzah", categoria: "Editorial", duracion: "45-60 seg", entrega: "2026-12-07", etapa: 3, espera: "", estado: "Hay que enviarle el alta para color", despues: "Highlight Nora & Hamzah (3-5 min)" },
+            { id: "cmd-1", editor: "Carlos", proyecto: "Madison & Leor", categoria: "Editorial", duracion: "45 seg", entrega: "", etapa: 3, espera: "", estado: "Hay que conectar el alta para color", despues: "" },
             { id: "cmd-3", editor: "Andre", proyecto: "Inesa & Gevork", categoria: "Master Documentary", duracion: "35-40 min", entrega: "", etapa: 0, espera: "Esperando el archivo de la canción de los valses", estado: "Montando el primer corte. Estuvo de viaje y vuelve el 9 dic. Ya tiene los clips de valses que faltaban y las correcciones de traducción de los novios en Frame.io. Pendiente hablar con Ale de Present Nostalgia", despues: "" },
-            { id: "cmd-7", editor: "Kevin", proyecto: "Marian & Ander", categoria: "Selección", duracion: "—", entrega: "", etapa: 0, espera: "", estado: "Ya dejó lista la selección de Fernanda & Timo. Recibió el material el 3 dic. Revisando unos clips que no reconectan (posible tema de proxies)", despues: "" },
+            { id: "cmd-7", editor: "Kevin", proyecto: "Marian & Ander", categoria: "Selección", duracion: "—", entrega: "", etapa: 0, espera: "", estado: "Con Marian & Ander, revisando los clips que no reconectan", despues: "" },
             { id: "cmd-8", editor: "Patricio", proyecto: "Ana & Barbara", categoria: "Selección", duracion: "—", entrega: "", etapa: 0, espera: "", estado: "Confirmó la selección el 30 nov. En selección", despues: "" }
         ];
 
