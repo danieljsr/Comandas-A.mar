@@ -309,8 +309,8 @@
         let comandas = [];
 
         // VERSIÓN DE DATOS: al cambiarla, todos los navegadores cargan las comandas publicadas
-        const DATA_VERSION = "2026-12-09-2";
-        const UPDATED_AT = "2026-12-09T14:45:00-04:00";
+        const DATA_VERSION = "2026-12-09-3";
+        const UPDATED_AT = "2026-12-09T14:52:00-04:00";
         const STAGES = ["Edición", "Revisión", "Correcciones", "Color", "Rev. final", "Entregado"];
 
         // COMANDAS PUBLICADAS (entrega en formato AAAA-MM-DD, vacío si no hay fecha)
@@ -318,7 +318,7 @@
             { id: "cmd-4", editor: "Javi", proyecto: "Sammie & Jordan", categoria: "Signature film", duracion: "12-15 min", entrega: "2026-12-04", etapa: 0, espera: "", estado: "En edición. Confirmó el 8 dic que el clip AMAR_CAM1_9506 ya le abre. Viajó el 8 dic y sigue trabajando; apunta a mandar el primer corte esta semana · final 18 dic", despues: "" },
             { id: "cmd-5", editor: "Daniel", proyecto: "Tania & Juan Antonio", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 2, espera: "", estado: "Afinando los últimos planos del color para presentarlo", despues: "Ceremonia raw de Tania & Juan Antonio" },
             { id: "cmd-6", editor: "Machin", proyecto: "Elena & Guillermo", categoria: "Highlight", duracion: "2-3 min", entrega: "", etapa: 0, espera: "", estado: "En edición del highlight. Avisó el 1 dic que va atrasado con la entrega. La corrección de la otra pieza ya fue aprobada", despues: "" },
-            { id: "cmd-9", editor: "Gilberto", proyecto: "Essie & Jeremy", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 3, espera: "Falta el conformado", estado: "C4 enviada el 7 dic y aprobada por Ale el 8 dic. Pasa a color: falta que envíe el conformado (secuencia limpia en V1) para reconectar en alta y devolverle un ProRes 422HQ", despues: "" },
+            { id: "cmd-9", editor: "Gilberto", proyecto: "Essie & Jeremy", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 3, espera: "", estado: "C4 enviada el 7 dic y aprobada por Ale el 8 dic. Pasa a color: ya sabe cómo armar el conformado (secuencia limpia en V1) para reconectar en alta y devolverle un ProRes 422HQ", despues: "" },
             { id: "cmd-2", editor: "Joel", proyecto: "Nora & Hamzah", categoria: "Editorial", duracion: "45-60 seg", entrega: "2026-12-07", etapa: 3, espera: "", estado: "v4 el 7 dic y v5 el 8 dic. Ale aprobó el camino «Rosalía» con un ajuste (quitar un plano y extender otro). Envió la timeline para color el 9 dic", despues: "Highlight Nora & Hamzah (3-5 min)" },
             { id: "cmd-1", editor: "Carlos", proyecto: "Madison & Leor", categoria: "Editorial", duracion: "45 seg", entrega: "", etapa: 3, espera: "Faltan audios de Madison", estado: "V2 de 45 seg el 7 dic, aprobada por Ale el 8 dic. Envió el conformado de color el 8 dic. Falta el mic de Madison: solo tiene el 2do mic", despues: "" },
             { id: "cmd-3", editor: "Andre", proyecto: "Inesa & Gevork", categoria: "Master Documentary", duracion: "35-40 min", entrega: "", etapa: 0, espera: "Esperando el archivo de la canción de los valses", estado: "Montando el primer corte. Estuvo de viaje y vuelve el 9 dic. Ya tiene los clips de valses que faltaban y las correcciones de traducción de los novios en Frame.io. Pendiente hablar con Ale de Present Nostalgia", despues: "" },
@@ -346,7 +346,7 @@
         // PIZARRA DE PENDIENTES: checklist que Daniel dicta. { texto, para (opcional), fecha (opcional), hecho: true para tacharlo }
         const PENDIENTES = [
             { texto: "Pasarle a Carlos los audios que faltan de Madison & Leor (mic de Madison)", para: "Machin → Carlos · pedido el 8 dic" },
-            { texto: "Explicarle a Gilberto cómo armar el conformado de color de Essie & Jeremy", para: "Daniel → Gilberto · Ale lo pidió el 8 dic" },
+            { texto: "Explicarle a Gilberto cómo armar el conformado de color de Essie & Jeremy", para: "Daniel → Gilberto · explicado el 9 dic", hecho: true },
             { texto: "Contenidos de Present Nostalgia listos para la 2da semana de enero", para: "Andre · Ale lo recordó el 7 dic" },
             { texto: "Conseguir el archivo de «Fly Me To The Moon» (Bobby Womack) que usaron en los valses de Inesa & Gevork", para: "Andre · pedido el 1 dic" },
             { texto: "Comentarios del primer corte del Editorial de Madison & Leor", para: "Machin → Carlos · aprobado el 8 dic", hecho: true },
