@@ -309,21 +309,21 @@
         let comandas = [];
 
         // VERSIÓN DE DATOS: al cambiarla, todos los navegadores cargan las comandas publicadas
-        const DATA_VERSION = "2026-12-15-1";
-        const UPDATED_AT = "2026-12-15T23:50:00-04:00";
+        const DATA_VERSION = "2026-12-18-1";
+        const UPDATED_AT = "2026-12-18T11:00:00-04:00";
         const STAGES = ["Edición", "Revisión", "Correcciones", "Color", "Rev. final", "Entregado"];
 
         // COMANDAS PUBLICADAS (entrega en formato AAAA-MM-DD, vacío si no hay fecha)
         const defaultComandas = [
-            { id: "cmd-4", editor: "Javi", proyecto: "Sammie & Jordan", categoria: "Signature film", duracion: "12-15 min", entrega: "2026-12-04", etapa: 1, espera: "Feedback nuestro", estado: "Entregó el primer corte el 14 dic. Pendiente nuestro feedback · final 18 dic", despues: "" },
+            { id: "cmd-4", editor: "Javi", proyecto: "Sammie & Jordan", categoria: "Signature film", duracion: "12-15 min", entrega: "2026-12-04", etapa: 2, espera: "", estado: "Recibió comentarios el 16 dic. Subtítulos en Futura blanca. En correcciones · final hoy 18 dic", despues: "" },
             { id: "cmd-5", editor: "Daniel", proyecto: "Tania & Juan Antonio", categoria: "Ceremonia completa", duracion: "—", entrega: "", etapa: 0, espera: "", estado: "Armando la ceremonia. Signature film entregado a cliente, esperando comentarios", despues: "" },
             { id: "cmd-6", editor: "Machin", proyecto: "Elena & Guillermo", categoria: "Highlight", duracion: "2-3 min", entrega: "", etapa: 0, espera: "", estado: "En edición", despues: "" },
-            { id: "cmd-9", editor: "Gilberto", proyecto: "Essie & Jeremy", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 3, espera: "", estado: "Conformado en alta enviado para color. Por confirmar si pudo descargarlo", despues: "" },
-            { id: "cmd-2", editor: "Joel", proyecto: "Nora & Hamzah", categoria: "Editorial", duracion: "45 seg", entrega: "2026-12-26", etapa: 0, espera: "Esperando gráficas", estado: "Editorial 2 en edición. Más solemne y pausado, con la canción propuesta para la otra pieza. Editorial I ya en color", despues: "Highlight Nora & Hamzah (3-5 min)" },
-            { id: "cmd-1", editor: "Carlos", proyecto: "Madison & Leor", categoria: "Editorial", duracion: "45 seg", entrega: "", etapa: 3, espera: "Esperando gráficas", estado: "Coloreando. Solo espera las gráficas, se las mandamos mañana", despues: "" },
+            { id: "cmd-9", editor: "Gilberto", proyecto: "Essie & Jeremy", categoria: "Signature film", duracion: "12-15 min", entrega: "", etapa: 3, espera: "", estado: "Descargando el conformado para color (link nuevo el 17 dic)", despues: "" },
+            { id: "cmd-2", editor: "Joel", proyecto: "Nora & Hamzah", categoria: "Editorial", duracion: "45 seg", entrega: "2026-12-26", etapa: 1, espera: "Feedback nuestro", estado: "Editorial I final enviado (color + gráficas). Editorial 2: primer acercamiento enviado, en revisión", despues: "Highlight Nora & Hamzah (3-5 min)" },
+            { id: "cmd-1", editor: "Carlos", proyecto: "Madison & Leor", categoria: "Editorial", duracion: "45 seg", entrega: "", etapa: 5, espera: "", estado: "Editorial entregado y aprobado por el cliente. Nava & Luke: V2 y V3 enviadas, en revisión. Por asignar lo siguiente", despues: "" },
             { id: "cmd-3", editor: "Andre", proyecto: "Inesa & Gevork", categoria: "Master Documentary", duracion: "35-40 min", entrega: "", etapa: 1, espera: "Feedback nuestro", estado: "Entregó el primer corte del Master Doc. Pendiente nuestro feedback. Pendiente hablar con Ale de Present Nostalgia", despues: "" },
             { id: "cmd-7", editor: "Kevin", proyecto: "Marian & Ander", categoria: "Selección", duracion: "—", entrega: "", etapa: 0, espera: "", estado: "Ya reconectó el material de Marian & Ander. En selección", despues: "" },
-            { id: "cmd-8", editor: "Patricio", proyecto: "Ana & Barbara", categoria: "Selección", duracion: "—", entrega: "", etapa: 0, espera: "", estado: "Confirmó la selección el 30 nov. En selección", despues: "" }
+            { id: "cmd-8", editor: "Patricio", proyecto: "Ana & Barbara", categoria: "Selección", duracion: "—", entrega: "", etapa: 0, espera: "", estado: "Material OK. Entrega la selección el lunes 21 dic", despues: "" }
         ];
 
         // AUTO-ACTUALIZACIÓN: revisa si hay una versión publicada más nueva y recarga
@@ -345,11 +345,15 @@
 
         // PIZARRA DE PENDIENTES: checklist que Daniel dicta. { texto, para (opcional), fecha (opcional), hecho: true para tacharlo }
         const PENDIENTES = [
-            { texto: "Feedback del primer corte de Sammie & Jordan (final 18 dic)", para: "Daniel → Javi" },
+            { texto: "Confirmar con Javi la final de Sammie & Jordan (vence hoy)", para: "Daniel → Javi · 18 dic" },
+            { texto: "Revisar Editorial I final y Editorial 2 de Nora & Hamzah", para: "Daniel → Joel" },
+            { texto: "Revisar V2 y V3 de Nava & Luke para entregar", para: "Ale → Carlos" },
+            { texto: "Asignarle a Carlos lo siguiente", para: "Daniel → Carlos" },
+            { texto: "Feedback del primer corte de Sammie & Jordan (final 18 dic)", para: "Javi · enviado el 16 dic", hecho: true },
             { texto: "Feedback del primer corte del Master Doc de Inesa & Gevork", para: "Daniel → Andre" },
-            { texto: "Mandar gráficas de Nora & Hamzah y Madison & Leor", para: "Daniel → Joel y Carlos · mañana 16 dic" },
-            { texto: "Confirmar si Gilberto pudo descargar el conformado de color", para: "Daniel → Gilberto" },
-            { texto: "Respuesta de Patricio: ¿descargó el material y cuándo entrega la selección de Ana & Barbara?", para: "Daniel → Patricio · escrito el 11 dic" },
+            { texto: "Mandar gráficas de Nora & Hamzah y Madison & Leor", para: "Joel y Carlos · enviadas", hecho: true },
+            { texto: "Confirmar si Gilberto pudo descargar el conformado de color", para: "Gilberto · descargando desde el 17 dic", hecho: true },
+            { texto: "Respuesta de Patricio: ¿descargó el material y cuándo entrega la selección de Ana & Barbara?", para: "Patricio · entrega el lunes 21 dic", hecho: true },
             { texto: "Respuesta de Javi: primer corte de Sammie & Jordan", para: "Javi · entregado el 14 dic", hecho: true },
             { texto: "Respuesta de Andre: avance del Master Doc (23 dic), canción de los valses y Present Nostalgia", para: "Andre · entregó el primer corte", hecho: true },
             { texto: "Pasarle a Carlos los audios que faltan de Madison & Leor (mic de Madison)", para: "Carlos · resuelto el 8 dic", hecho: true },
