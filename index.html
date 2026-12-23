@@ -309,7 +309,7 @@
         let comandas = [];
 
         // VERSIÓN DE DATOS: al cambiarla, todos los navegadores cargan las comandas publicadas
-        const DATA_VERSION = "2026-12-23-1";
+        const DATA_VERSION = "2026-12-23-2";
         const UPDATED_AT = "2026-12-23T16:00:00-04:00";
         const STAGES = ["Edición", "Revisión", "Correcciones", "Color", "Rev. final", "Entregado"];
 
@@ -322,7 +322,7 @@
             { id: "cmd-2", editor: "Joel", proyecto: "Nora & Hamzah", categoria: "Editorial", duracion: "45 seg", entrega: "2026-12-26", etapa: 2, espera: "", estado: "Editorial I: ajustes de gráficas y se entrega. Editorial 2: replanteando con imágenes nuevas (pelo suelto, ceremonia, místico, tribal), comparte hoy", despues: "Highlight Nora & Hamzah (3-5 min)" },
             { id: "cmd-1", editor: "Carlos", proyecto: "Madison & Leor", categoria: "Editorial", duracion: "45 seg", entrega: "", etapa: 5, espera: "", estado: "Madison & Leor entregado y aprobado. Nava & Luke: V2 y V3 listas para compartir. Por asignar lo siguiente", despues: "" },
             { id: "cmd-3", editor: "Andre", proyecto: "Inesa & Gevork", categoria: "Master Documentary", duracion: "35-40 min", entrega: "", etapa: 2, espera: "XML de speeches", estado: "Ajustando comentarios del Master Doc (vence 23 dic). Ya tiene las tipografías, falta el XML de speeches con las correcciones de la novia. Taller: algo antes de fin de año", despues: "" },
-            { id: "cmd-7", editor: "Kevin", proyecto: "Marian & Ander", categoria: "Selección", duracion: "—", entrega: "", etapa: 1, espera: "", estado: "Selección completa con drone entregada el 21 dic. La orquesta quedó sin sincronizar", despues: "" },
+            { id: "cmd-7", editor: "Kevin", proyecto: "Marian & Ander", categoria: "Selección", duracion: "—", entrega: "", etapa: 5, espera: "", estado: "Selección de Marian & Ander entregada completa (con drone)", despues: "" },
             { id: "cmd-8", editor: "Patricio", proyecto: "Ana & Barbara", categoria: "Selección", duracion: "—", entrega: "", etapa: 0, espera: "Entrega vencida 21 dic", estado: "Iba a entregar la selección el lunes 21 dic. Sin noticias", despues: "" }
         ];
 
@@ -348,7 +348,7 @@
             { texto: "Mandarle a Andre el XML de speeches con las correcciones de la novia", para: "Daniel y Carlos → Andre" },
             { texto: "Revisar el color de Essie & Jeremy", para: "Daniel → Gilberto · entregado el 23 dic" },
             { texto: "Revisar la V3 de Sammie & Jordan", para: "Daniel → Javi · entregada el 22 dic" },
-            { texto: "Resolver la orquesta sin sincronizar de Marian & Ander", para: "Daniel → Kevin" },
+            { texto: "Selección de Marian & Ander", para: "Kevin · lista", hecho: true },
             { texto: "Confirmar la selección de Ana & Barbara", para: "Daniel → Patricio · vencida 21 dic" },
             { texto: "Confirmar con Javi la final de Sammie & Jordan (vence hoy)", para: "Daniel → Javi · 18 dic", hecho: true },
             { texto: "Revisar Editorial I final y Editorial 2 de Nora & Hamzah", para: "Daniel → Joel", hecho: true },
